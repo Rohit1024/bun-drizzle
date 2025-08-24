@@ -1,0 +1,27 @@
+{
+  "name": "bun-drizzle",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.15.5",
+    "drizzle-kit": "^0.31.4"
+  },
+  "scripts": {
+    "start": "Bun run ./src/index.ts",
+    "db:migrate": "drizzle-kit migrate",
+    "db:generate": "drizzle-kit generate",
+    "migrate": "Bun run ./src/migrate.ts"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google-cloud/cloud-sql-connector": "^1.8.3",
+    "@hono/node-server": "^1.19.0",
+    "drizzle-orm": "^0.44.4",
+    "hono": "^4.9.4",
+    "pg": "^8.16.3"
+  }
+}
